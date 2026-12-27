@@ -29,3 +29,8 @@ Endpoints:
 
 - `GET /.well-known/agent.json`
 - `POST /invoke`
+
+## Documentation and Standards
+
+- [Documentation index](docs/README.md)
+- [Error catalog](errors/README.md)
